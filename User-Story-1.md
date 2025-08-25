@@ -1,11 +1,11 @@
-PHP Programming
-1.1. Giới thiệu .
+# PHP Programming
+## 1.1. Giới thiệu .
 
 Phần này cung cấp cái nhìn tổng quan về ngôn ngữ lập trình PHP. Bạn sẽ tìm hiểu về lịch sử ra đời, mục đích phát triển và vai trò quan trọng của PHP trong việc tạo ra các trang web động.
 
 PHP là một ngôn ngữ mã nguồn mở chạy phía máy chủ (server-side scripting language), giúp xử lý yêu cầu của người dùng và tạo ra mã HTML trả về trình duyệt. Khái niệm này sẽ được giải thích rõ trong phần này để bạn hiểu được cơ chế hoạt động cơ bản của PHP trên nền web.
 
-1.2. Cú pháp PHP cơ bản .
+## 1.2. Cú pháp PHP cơ bản .
 
 Đây là phần nền tảng, giới thiệu các quy tắc viết mã PHP:
 
@@ -46,7 +46,7 @@ Logic: &&, ||, !
 
 Cú pháp câu lệnh: Mỗi câu lệnh trong PHP phải kết thúc bằng dấu chấm phẩy ;.
 
-1.3. Cấu trúc điều khiển (Control Structures) .
+## 1.3. Cấu trúc điều khiển (Control Structures) .
 
 Phần này giúp bạn xây dựng logic và luồng điều khiển cho chương trình:
 
@@ -72,7 +72,7 @@ while – lặp khi điều kiện còn đúng
 
 foreach – dùng với mảng, rất phổ biến trong PHP
 
-1.4. Hàm (Functions) .
+## 1.4. Hàm (Functions) .
 
 Hàm là các khối mã có thể tái sử dụng, giúp chương trình rõ ràng, dễ bảo trì:
 
@@ -89,7 +89,7 @@ Truyền tham số: Hàm có thể nhận một hoặc nhiều giá trị đầu
 
 Trả về giá trị: Dùng từ khóa return để trả lại kết quả từ hàm
 
-1.5. Vai trò của PHP trong phát triển ứng dụng web .
+## 1.5. Vai trò của PHP trong phát triển ứng dụng web .
 
 PHP là “bộ não” xử lý logic phía máy chủ, giúp website trở nên tương tác và thông minh hơn:
 
