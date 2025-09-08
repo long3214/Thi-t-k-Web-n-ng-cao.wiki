@@ -20,6 +20,7 @@ Route::get('/', function () {
 Route::get('/user', function () {
     return view('user'); // Trả về view user.blade.php
 });
+
 Giải thích:
 
 Route::get('/'): Định nghĩa một route cho phương thức GET tại đường dẫn gốc (/). Khi người dùng truy cập vào đường dẫn này, nó sẽ trả về chuỗi "Hello World".
