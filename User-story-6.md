@@ -31,12 +31,9 @@ use App\Http\Controllers\HelloController;
 Route::get('/greet', [HelloController::class, 'greet']); // Route để hiển thị thông điệp chào
 * Giải thích:
 
-greet(): Phương thức này sẽ được gọi khi người dùng truy cập vào đường dẫn /greet. Nó sẽ trả về một chuỗi thông điệp chào.
-Route: Khi người dùng truy cập vào /greet, Laravel sẽ gọi phương thức greet() trong HelloController.
-Tại sao ví dụ này quan trọng?
+1. greet(): Phương thức này sẽ được gọi khi người dùng truy cập vào đường dẫn /greet. Nó sẽ trả về một chuỗi thông điệp chào.
 
-Đơn giản và dễ hiểu: Đây là một ví dụ cơ bản giúp bạn hiểu cách hoạt động của controller trong Laravel.
-Cấu trúc rõ ràng: Ví dụ này cho thấy cách tổ chức mã nguồn một cách rõ ràng và dễ bảo trì.
+2. Route: Khi người dùng truy cập vào /greet, Laravel sẽ gọi phương thức greet() trong HelloController.
 # 3 Comment ( nhận xét )
 * Ưu điểm:
 
